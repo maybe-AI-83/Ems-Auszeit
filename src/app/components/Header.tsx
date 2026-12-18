@@ -12,7 +12,7 @@ export function Header() {
               <Waves className="w-5 h-5 text-white" />
             </div>
             <span className="text-xl tracking-wide" style={{ fontWeight: 300 }}>
-              EMS.auszeit
+              Ems-Auszeit
             </span>
           </div>
 

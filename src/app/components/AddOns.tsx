@@ -10,8 +10,8 @@ const addOns = [
       "Ein liebevoll gepackter Weidenkorb mit regionalen Spezialitäten, frischem Dinkelbrot und erfrischenden Säften.",
     price: "Ab 29 €",
     image:
-      "https://images.unsplash.com/photo-1760915170473-d8abc441e229?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwyfHxwaWNuaWMlMjBiYXNrZXQlMjBmb29kJTIwbmF0dXJlJTIwb3V0ZG9vcnxlbnwxfHx8fDE3ODEwODg2NTl8MA&ixlib=rb-4.1.0&q=80&w=800",
-    alt: "Picnic blanket with basket and camera on grass",
+      "https://images.unsplash.com/photo-1780294361861-035e3df6485b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwyfHx3aWNrZXIlMjBiYXNrZXQlMjBmb29kJTIwY2Fub2UlMjBib2F0JTIwcGljbmljfGVufDF8fHx8MTc4MTA5MTE1OXww&ixlib=rb-4.1.0&q=80&w=800",
+    alt: "Wicker basket on wooden platform by calm pond",
   },
   {
     id: 2,
@@ -20,8 +20,8 @@ const addOns = [
       "Ergonomische Sitzkissen mit bequemer Rückenlehne für maximal entspanntes Paddeln ohne Rückenschmerzen.",
     price: "5 € / Sitz",
     image:
-      "https://images.unsplash.com/photo-1760533535801-20dc5fca0fb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb21mb3J0YWJsZSUyMG91dGRvb3IlMjBjdXNoaW9uJTIwcmVsYXhpbmd8ZW58MXx8fHwxNzgxMDg4NjY1fDA&ixlib=rb-4.1.0&q=80&w=800",
-    alt: "Outdoor lounge seating with comfortable cushions",
+      "https://images.unsplash.com/photo-1534694796161-2e822a6b4911?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwzfHxjYW5vZSUyMHJvd2luZyUyMGJhY2slMjBzdXBwb3J0JTIwc2VhdCUyMGN1c2hpb258ZW58MXx8fHwxNzgxMDkxMTY3fDA&ixlib=rb-4.1.0&q=80&w=800",
+    alt: "Woman paddling canoe on river, view of canoe interior",
   },
   {
     id: 3,

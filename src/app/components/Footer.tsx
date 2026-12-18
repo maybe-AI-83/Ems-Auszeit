@@ -14,7 +14,7 @@ export function Footer() {
               <div className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-sage-green mt-0.5 flex-shrink-0" />
                 <div>
-                  <p style={{ fontWeight: 300 }}>EMS.auszeit</p>
+                  <p style={{ fontWeight: 300 }}>Ems-Auszeit</p>
                   <p className="text-white/70" style={{ fontWeight: 300 }}>
                     Am Emsufer 12
                     <br />
@@ -100,7 +100,7 @@ export function Footer() {
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-white/10 text-center">
           <p className="text-white/50 text-sm" style={{ fontWeight: 300 }}>
-            © 2026 EMS.auszeit. Alle Rechte vorbehalten.
+            © 2026 Ems-Auszeit. Alle Rechte vorbehalten.
           </p>
         </div>
       </div>

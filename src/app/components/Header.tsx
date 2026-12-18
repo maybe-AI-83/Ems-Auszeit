@@ -30,11 +30,11 @@ export function Header() {
           </nav>
 
           {/* CTA Button */}
-          <Button 
-            className="bg-terracotta hover:bg-terracotta/90 text-white px-6 rounded-full"
+          <Button
+            className="bg-[#D97D64] hover:bg-[#C66B53] text-white px-6 py-3 rounded-full transition-colors"
             style={{ fontWeight: 400 }}
           >
-            Book online
+            Auszeit buchen
           </Button>
         </div>
       </div>

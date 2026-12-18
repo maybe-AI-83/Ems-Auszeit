@@ -1,0 +1,10 @@
+{
+  "description": "Offers a serene online platform for booking premium boat rentals on the Ems river, designed for families and couples seeking a relaxing nature escape.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
